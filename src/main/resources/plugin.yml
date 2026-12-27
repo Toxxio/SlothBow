@@ -1,0 +1,5 @@
+name: Sloth
+version: '1.0.0'
+main: me.sloth.SlothPlugin
+api-version: '26.3'
+description: The Bow of Eternal Laziness
