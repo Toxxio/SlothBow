@@ -1,0 +1,13 @@
+cooldown-seconds: 20
+target-range: 50
+
+slumber:
+  freeze-seconds: 10
+  strike-after-seconds: 3
+  true-damage: 14.0      # 14 = 7 hearts
+  giant-size: 9.0
+  force-totem-pop: true
+
+swarm:
+  arrows: 20
+  damage-per-arrow: 1.0  # 2 = 1 heart
